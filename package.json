@@ -1,0 +1,33 @@
+{
+  "name": "lexi-webhook-poc",
+  "version": "1.0.0",
+  "description": "PoC de webhook não-bloqueante para Lexi (WhatsApp + LLM async)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "webhook",
+    "whatsapp",
+    "async",
+    "poc"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.8.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.4"
+  }
+}
